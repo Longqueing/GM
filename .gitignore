@@ -1,0 +1,69 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+uploads/
+
+# 环境变量文件（非常重要！不要上传 .env）
+.env
+.env.local
+.env.*.local
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 日志文件
+logs/
+*.log
+
+# 覆盖率报告
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# 打包文件
+*.tar.gz
+*.zip
+*.egg-info/
+dist/
+build/
+
+# 数据库文件（除了 migrations）
+*.sqlite3
+*.db
+
+# 静态文件收集目录（如果使用 collectstatic）
+staticfiles/
+
+# 媒体文件（用户上传的）
+media/
